@@ -1,0 +1,6 @@
+{
+  "name": "تطبيع",
+  "description": "تطبيق تطبيع لمتابعة نظام يومي لتطوير الشخصية والانضباط لمدة 60 يومًا.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
